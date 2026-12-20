@@ -21,14 +21,23 @@ export default function Portfolio() {
        liveLink: "https://www.innovhubs.com",
        caseStudyLink: "/project/2"
      },
-     {
-      title:"AutoFlow",
-      image: './autoflow.png',
-      description:"An Software that can collect leads for any  businesess and helps take better decision",
-      techs: ['Next.js', 'TailwindCSS', 'ShadCn', "TypeScript", 'Gemini API', 'BullMq'],
-      live: '#',
-      caseStudyLink:"/project/3"
 
+     {
+      title:"RentLogis",
+      image: './rentlogis.png',
+      description:"A site for an Equipment rental agency where customers can explore equipments and rent equipments",
+      techs: ['Next.js', 'TailwindCSS', 'ShadCn', "TypeScript", ],
+      live: 'https://rent-logis.vercel.app/',
+      caseStudyLink:"/project/3"
+      
+     },
+     {
+      title:"Zion&Zenith",
+      image: './zion.png',
+      description:"A real estate site where customers can explore property, request a quote and request a site visit",
+      techs: ['Next.js', 'TailwindCSS', 'ShadCn',  "TypeScript"],
+      live: 'https://real-estate-ten-tau-88.vercel.app/',
+      caseStudyLink:"/project/3"
      }
   ]
   const handleClickCaseStudy = (href:string)=>{
@@ -107,7 +116,7 @@ export default function Portfolio() {
                   </a>
                 </Button>
                 
-                <Button
+                {/* <Button
                   variant={'default'}                  
                   size="sm"
                   className="gap-2 border bg-transparent hover:text-muted-foreground border-amber-50 font-medium p-5"
@@ -116,7 +125,7 @@ export default function Portfolio() {
                   
                 >             
                   <span>Case Study </span><ArrowRight className="h-4 w-4 hover:text-muted" />                  
-                </Button>
+                </Button> */}
               </div>
             </div>
           </div>
